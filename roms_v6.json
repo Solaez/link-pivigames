@@ -399949,7 +399949,20 @@
             "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scz3wg.jpg",
             "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scz3wh.jpg"
           ],
-          "downloads": [],
+          "downloads": [
+            {
+              "label": "Carpeta",
+              "url": "magnet:?xt=urn:btih:G7DZXEO7Q3C6POBCNHRCEBFOPO54DCCL&dn=pp-ns-2&tr=http%3A%2F%2Fbt1.archive.org%3A6969%2Fannounce",
+              "size": "",
+              "type": "base"
+            },
+            {
+              "label": "nup",
+              "url": "magnet:?xt=urn:btih:KKVPXOK72X7LN6VRJD5OSRIILYVTWTXC&dn=Pok%C3%A9mon%20Pokopia%20%5BNUP%5D&tr=http%3A%2F%2Fbt.t-ru.org%2Fann",
+              "size": "",
+              "type": "base"
+            }
+          ],
           "instructions": []
         },
         {
@@ -400367,9 +400380,183 @@
           ],
           "downloads": [],
           "instructions": []
+        },
+        {
+          "title": "Pragmata",
+          "id": "game-1efh8o",
+          "developer": "Capcom",
+          "year": 2026,
+          "genre": "Shooter, Adventure",
+          "region": "GLOBAL",
+          "size": "13.18 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobxnx.jpg",
+          "description": "Pragmata is a sci-fi action-adventure game set in the near future. The story follows Hugh and his android companion Diana as they navigate a Lunar research station. Gameplay incorporates action elements alongside mechanics involving interaction with systems within the environment.",
+          "videoId": "0FTq_snLzIw",
+          "downloadUrl": "magnet:?xt=urn:btih:NGL5DP2AOX7C4WLCJ7IHZZ2VVUXNUHX7&dn=pragmata%20switch2%20-%20NX2-relink&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8bl9.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8bla.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8bhe.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8blb.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8bhf.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc8blc.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
+        },
+        {
+          "title": "Red Dead Redemption",
+          "id": "game-1lm80a",
+          "developer": "Rockstar North",
+          "year": 2010,
+          "genre": "Shooter, Role-playing (RPG), Adventure",
+          "region": "GLOBAL",
+          "size": " 11.44 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lcv.jpg",
+          "description": "A modern-day Western epic, Red Dead Redemption takes John Marston, a relic from the fast-closing time of the gunslinger, through an open world filled with wildlife, mini-games, and shootouts. Marston sets out to hunt down his old gang mates for the government, who have taken away his family. Along his journey, he meets many characters emblematic of the Wild West, heroism, and the new civilization.",
+          "videoId": "PD24MkbHQrc",
+          "downloadUrl": "magnet:?xt=urn:btih:N3VYOCIRPU7XPFPCPR3ENX5RQF4E4N6B&dn=rdr-switch2-ru-NX2-relink&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/kb2l3ty0uwvktogoiicx.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sctl91.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sctl92.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/q7homzi5rjybswimfakb.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/dn5pz8gvd4jobsqrcjy3.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/eaj8ukcnb9pqrupxxr5g.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/b8hdl5qreh7cnce6ste8.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
+        },
+        {
+          "title": "Resident Evil 4 Gold Edition for Nintendo Switch 2",
+          "id": "game-f5o2i2",
+          "developer": "Capcom",
+          "year": 2024,
+          "genre": "Shooter, Puzzle, Adventure",
+          "region": "GLOBAL",
+          "size": "26.86 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocveq.jpg",
+          "description": "The Gold Edition includes the main game, the additional story mode Separate Ways, as well as the Extra DLC Pack, and is available February 9, 2024!",
+          "videoId": "skUWFSK9TdM",
+          "downloadUrl": "magnet:?xt=urn:btih:AYAKVIQCX3W3ADIGXPQJXK3O77FNYHJB&dn=Resident%20Evil%204%20Gold%20Edition%20for%20Nintendo%20Switch%202%20NX2-relink&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scqe6m.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scqe6n.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scqe6o.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scqe6p.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scqe6q.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scqe6r.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scqe6s.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scqe6t.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
+        },
+        {
+          "title": "Kirby and the Forgotten Land: Nintendo Switch 2 Edition + Star-Crossed World",
+          "id": "game-ss1eqp",
+          "developer": "HAL Laboratory",
+          "year": 2025,
+          "genre": "Platform, Adventure",
+          "region": "GLOBAL",
+          "size": "14.37 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co9m76.jpg",
+          "description": "In Star-Crossed World, a new story included in the upgrade pack, Kirby must use his abilities, including the all-new Mouthful Modes, to clear a trail through uncharted territory. The upgrade pack will include this new content which can be played in single-player and local co-op, as well as improved performance for the entire game.",
+          "videoId": "Q5peJd37J-k",
+          "downloadUrl": "magnet:?xt=urn:btih:67BSJB3O3U3LSXHTNNEG3ZIWCL2PLDYZ&dn=kirby&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3g5.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3g6.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3g2.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3g3.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3g4.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
+        },
+        {
+          "title": "Yakuza 0: Director's Cut",
+          "id": "game-vdlb90",
+          "developer": "Ryu Ga Gotoku Studio",
+          "year": 2025,
+          "genre": "Fighting, Role-playing (RPG), Simulator, Hack and slash/Beat 'em up, Adventure",
+          "region": "GLOBAL",
+          "size": "46.32 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocbuz.jpg",
+          "description": "Yakuza 0: Director's Cut is the definitive edition of the critically acclaimed prequel to the Yakuza series.\n\nDirector's Cut content gives deeper insight into key incidents and character backstories with never-before-seen cutscenes and enhanced features like English and Chinese voiceovers, and multi-language text support. Plus, the Red Light Raid online multiplayer mode lets you join forces with friends and choose from 60 playable characters to take down hordes of enemies.",
+          "videoId": "GLfVy1VqR3E",
+          "downloadUrl": "magnet:?xt=urn:btih:5ARR7H7J7RHW3Y2VL75JT6IXJLWP4GZD&dn=Yakuza%200%20Director's%20Cut%20%5B0400BBB020FF0000%5D.nup&xl=49737276333&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scywoo.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3jx.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3jy.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3jz.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3k0.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3k1.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3k2.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3k3.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
+        },
+        {
+          "title": " Grand Theft Auto V para Nintendo Switch 2",
+          "id": "game-d78lxj",
+          "developer": "Rockstar North",
+          "year": 2013,
+          "genre": "Shooter, Racing, Adventure",
+          "region": "GLOBAL",
+          "size": "15.43 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co2lbd.jpg",
+          "description": "Grand Theft Auto V is a vast open world game set in Los Santos, a sprawling sun-soaked metropolis struggling to stay afloat in an era of economic uncertainty and cheap reality TV. The game blends storytelling and gameplay in new ways as players repeatedly jump in and out of the lives of the game’s three lead characters, playing all sides of the game’s interwoven story.",
+          "videoId": "PIF_fqFZEuk",
+          "downloadUrl": "magnet:?xt=urn:btih:Y3FDBNTCLZ3F4U7SDAMJDTFMZRZ4W5UV&dn=switch&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/n3t2agwuxlqggp3kryf9.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10f91.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10f92.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10f93.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10f94.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10f95.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10f96.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc10f97.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
+        },
+        {
+          "title": "Hogwarts Legacy Switch 2 Edition ",
+          "id": "game-2ynaeo",
+          "developer": "Avalanche Software",
+          "year": 2023,
+          "genre": "Role-playing (RPG), Adventure",
+          "region": "GLOBAL",
+          "size": "26.98 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co7lbo.jpg",
+          "description": "This edition comes with the Dark Arts cosmetic set and Thestral mount, as well as the Dark Arts battle arena and 72 hour early access to the game.",
+          "videoId": "",
+          "downloadUrl": "magnet:?xt=urn:btih:47KJVW4PI3QSU5SKTAJ7SDOFLHSG3AD7&dn=HogwardsLegacySwitch2&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann",
+          "screenshots": [],
+          "downloads": [],
+          "instructions": []
         }
       ],
-      "romCount": 19
+      "romCount": 26
     },
     {
       "id": "xbox",

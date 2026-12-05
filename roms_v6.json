@@ -233195,7 +233195,7 @@
       "description": "Qué saltos pegamos desde los 32 bits hasta hoy! Si la primera\nPlayStation cimentó las bases del 3D, la PlayStation 4 (PS4) llevó esa visión a un nivel de realismo y narrativa cinematográfica sin precedentes.",
       "emulator": "shadps4",
       "fileExtensions": [
-        ".bin"
+        ".bin .PKG"
       ],
       "roms": [
         {
@@ -234493,7 +234493,12 @@
           "instructions": []
         }
       ],
-      "romCount": 52
+      "romCount": 52,
+      "emulatorUrlWin": "",
+      "emulatorExeWin": "",
+      "emulatorUrlLinux": "",
+      "emulatorExeLinux": "",
+      "emulatorTypeLinux": ""
     },
     {
       "id": "custom-1774923316679",
@@ -399839,7 +399844,7 @@
       "name": "Nintendo Switch 2",
       "shortName": "Switch 2",
       "logoText": "Nintendo Switch 2",
-      "gradient": "linear-gradient(135deg, #ff0000, #ff7575)",
+      "gradient": "linear-gradient(135deg, #ff0000, #fd6868)",
       "emulator": "eglantine",
       "emulatorUrlWin": "",
       "emulatorExeWin": "",
@@ -400554,9 +400559,185 @@
           "screenshots": [],
           "downloads": [],
           "instructions": []
+        },
+        {
+          "title": "Resident Evil 7 Gold Edition & Village Gold Edition",
+          "id": "game-zozmqq",
+          "developer": "Capcom",
+          "year": 2023,
+          "genre": "Shooter, Adventure",
+          "region": "GLOBAL",
+          "size": "22.05 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/co659o.jpg",
+          "description": "A bundle containing Resident Evil 7: Biohazard - Gold Edition and Resident Evil Village: Gold Edition.",
+          "videoId": "",
+          "downloadUrl": "magnet:?xt=urn:btih:GQLPGWWM5CGVEGCEO5QULPJRAKMLIFN5&dn=Resident%20Evil%207%20Gold%20Edition.nup&xl=23676705989&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckvs9.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckvsa.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckvsb.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckvsc.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckvsd.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckvse.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckvsi.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sckvsg.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
+        },
+        {
+          "title": "Elden Ring: Tarnished Edition",
+          "id": "game-fnw0n7",
+          "developer": "FromSoftware",
+          "year": 2026,
+          "genre": "Role-playing (RPG), Adventure",
+          "region": "GLOBAL",
+          "size": "41.23 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coc8ea.jpg",
+          "description": "This edition of the game includes the original game “Elden Ring” , the expansion “Shadow of the Erdtree”, a new armor and horse appearance customization features.",
+          "videoId": "au61mbvyzbA",
+          "downloadUrl": "magnet:?xt=urn:btih:QORQPVXZAPNADQ4CBVXR6HU4GM2UGFE5&dn=ELDEN%20RING%20Tarnished%20Edition&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13s3o.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13s3n.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13s3q.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13s3l.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13s3r.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc13s3j.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
+        },
+        {
+          "title": "The Legend of Zelda: Tears of the Kingdom - Nintendo Switch 2 Edition",
+          "id": "game-szvnxv",
+          "developer": "Nintendo EPD Production Group No. 3",
+          "year": 2025,
+          "genre": "Puzzle, Adventure",
+          "region": "GLOBAL",
+          "size": "18.17 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coav5n.jpg",
+          "description": "In this sequel to The Legend of Zelda: Breath of the Wild, you’ll decide your own path through the sprawling landscapes of Hyrule and the mysterious islands floating in the vast skies above. Can you harness the power of Link’s new abilities to fight back against the malevolent forces that threaten the kingdom?\n\nNow with 240 additional voice memories in the Zelda Notes mobile app, you can experience the game with additional lore!",
+          "videoId": "dmDD7JSfhcE",
+          "downloadUrl": "magnet:?xt=urn:btih:7NF5HFIGHNLQ5LCCOA4FXES7RQ7BOWIW&dn=The%20Legend%20of%20Zelda_%20Tears%20of%20the%20Kingdom%20-%20Switch%202%20Edition%20%5B0400F2C0115B6001%5D%20%5Bv1.4.3%5D.nup&xl=19512825216&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3g7.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scw3g8.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
+        },
+        {
+          "title": "Hollow Knight Silksong Switch 2",
+          "id": "game-ijs0c5",
+          "developer": "Elvies",
+          "year": 2021,
+          "genre": "Platform, Adventure",
+          "region": "GLOBAL",
+          "size": "2.81 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cobebu.jpg",
+          "description": "Voyage across and beneath the salt-stricken seas in this thrilling nautically-themed expansion of Hollow Knight: Silksong, free for all players in 2026!",
+          "videoId": "qDFEeeLy6ws",
+          "downloadUrl": "magnet:?xt=urn:btih:QVUDPZT2RG6QAGXNYQQLEZQFCKYNIKHL&dn=Hollow%20Knight_%20Silksong%20%5B040013C00E930000%5D%20%5B1.0.30000%5D%20(LZ4).nup&xl=3015824992&tr=http%3A%2F%2Fbt.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16ogh.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16ogj.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16ogp.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16ogm.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16ogk.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16ogn.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16ogi.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc16ogl.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
+        },
+        {
+          "title": "Stellar Blade Complete Edition Switch 2",
+          "id": "game-ofdrsk",
+          "developer": "SHIFT UP",
+          "year": 2025,
+          "genre": "Role-playing (RPG), Hack and slash/Beat 'em up, Adventure",
+          "region": "GLOBAL",
+          "size": "23.93 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cocvcz.jpg",
+          "description": "Edition includes:\n• Stellar Blade\n• Planet Diving Suit (Captain) for EVE\n• Fluffy Bear Pack for the Drone\n\nBonus content:\n• Stargazer Suit for EVE\n• Half-rim Glasses for EVE\n• Quadruple Rectangle Earrings for EVE\n• Stargazer Coat for Lily\n• Stargazer Wear for Adam\n• Stargazer Pack for the Drone\n• 2,000 SP EXP\n• 5,000 Gold in-game currency\n\nStellar Blade: Twin Expansion Pack:\n• Stellar Blade x NieR:Automata\n• Stellar Blade x GODDESS OF VICTORY: NIKKE\n\n• Outfit CD-KEY to redeem time-limited Stellar Blade costume in GODDESS OF VICTORY: NIKKE free-to-play mobile game from Shift Up",
+          "videoId": "r7FaHEZZaAo",
+          "downloadUrl": "magnet:?xt=urn:btih:PRJ7ME76AONDHSUPPX7WF5F3WZ5TNOFD&dn=Stellar%20Blade%20Complete%20Edition.nup&xl=25692504289&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc154ko.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc154ks.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc154kt.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc154ku.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc154kp.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc154kq.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc154kr.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
+        },
+        {
+          "title": "Fallout 4: Anniversary Edition",
+          "id": "game-8vt2oo",
+          "developer": "Bethesda Game Studios",
+          "year": 2025,
+          "genre": "Shooter, Role-playing (RPG), Adventure",
+          "region": "GLOBAL",
+          "size": "56.59 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/coaqqe.jpg",
+          "description": "The base game, six official add-ons, and over 150 pieces of Creation Club content get bundled together in one neat package in celebration of Fallout 4’s 10th anniversary.",
+          "videoId": "3zKeAbOFFeE",
+          "downloadUrl": "magnet:?xt=urn:btih:FPVTR5WGJVV557XFFXXMDK7GNAXC5HHV&dn=Fallout%204%20Anniversary%20Edition&tr=http%3A%2F%2Fbt2.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11oa4.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11oa3.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11oa9.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/sc11oa7.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
+        },
+        {
+          "title": "Kunitsu-Gami: Path of the Goddess",
+          "id": "game-cxe316",
+          "developer": "Capcom Development Division 1",
+          "year": 2024,
+          "genre": "Strategy, Hack and slash/Beat 'em up",
+          "region": "GLOBAL",
+          "size": "10.03 GB",
+          "players": "1",
+          "rating": 4.5,
+          "coverUrl": "https://images.igdb.com/igdb/image/upload/t_cover_big/cob1tt.jpg",
+          "description": "Fend off foul creatures and lead the Spirit Stone Maiden on her path. Kunitsu-Gami: Path of the Goddess is a brand new title which upholds Capcom's legacy of original and innovative works. This labor of love follows in the tradition of truly unique titles such as Okami and Shinsekai – Into The Depths. Explore an incredible world in which traditional Japanese aesthetics are brought to stunning life by the power of RE Engine. Enjoy a unique gameplay experience blending action and strategy. Witness an epic clash between the spirit realm and mortal man.",
+          "videoId": "TBbz12bhyE8",
+          "downloadUrl": "magnet:?xt=urn:btih:PUFMXWNE6K6JPSXAZSICCOEIQ75T4ZY7&dn=Kunitsu-Gami_%20Path%20of%20the%20Goddess%20%5B04000470212CE000%5D%20%5B4.1.0%5D.nup&xl=10769256978&tr=http%3A%2F%2Fbt3.t-ru.org%2Fann",
+          "screenshots": [
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scr2mg.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scr2mh.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scr2md.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scr2mb.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scr2mc.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scr2mi.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scr2mj.jpg",
+            "https://images.igdb.com/igdb/image/upload/t_screenshot_big/scr2ma.jpg"
+          ],
+          "downloads": [],
+          "instructions": []
         }
       ],
-      "romCount": 26
+      "romCount": 33
     },
     {
       "id": "xbox",
